@@ -16,6 +16,7 @@ nav a[aria-current]{border-color:var(--sun)}
 .herotext{position:relative;text-align:center;color:#F9FAFC;padding:48px 24px 0}
 .herotext h1{margin:0;color:inherit;font-weight:400;font-size:clamp(32px,5.5vw,56px);letter-spacing:.03em;line-height:1.25}
 .herotext p{margin:12px 0 0;opacity:.85}
+.soon{display:inline-block;margin-top:6px;padding:9px 20px;border-radius:999px;background:rgba(249,250,252,.16);font-size:14px}
 .herolink{color:#F9FAFC;font-size:14px;text-underline-offset:4px}
 main{max-width:1040px;margin:0 auto;padding:0 24px}
 section{padding:72px 0 0}
@@ -56,3 +57,7 @@ footer{margin-top:96px;border-top:1px solid var(--line);text-align:center;paddin
 footer svg{width:32px;height:32px}
 footer p{margin:8px 0 0}
 @media (max-width:640px){.screens{grid-template-columns:1fr}.hero{height:490px}.herotext{padding-top:32px}}
+.herotext{padding-top:24px}
+.herotext p{margin-top:8px}
+.soon{margin-top:2px;padding:7px 18px}
+@media (max-width:640px){.herotext{padding-top:16px}.herotext p{margin-top:6px}}
